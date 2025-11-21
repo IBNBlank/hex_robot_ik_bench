@@ -1,0 +1,22 @@
+{
+    "model_path": "examples/adv/urdf/archer_y6.urdf",
+    "last_link": "link_6",
+    "traj_center": [
+        0.4,
+        0.0,
+        0.35,
+        0.9659258,
+        0.0,
+        0.0,
+        0.258819
+    ],
+    "traj_radius": 0.2,
+    "traj_period": 4.0,
+    "traj_center_duration": 0.5,
+    "csv_dir": "csv",
+    "mujoco_net_cfg": {
+        "ip": "127.0.0.1",
+        "port": 12345,
+        "client_timeout_ms": 200
+    }
+}
